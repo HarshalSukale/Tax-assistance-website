@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save Tax</title>
+    <link rel="icon" type="image/x-icon" href="1.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="head">
+        <div id="navbar">
+            <img id="logo" src="1.jpg" alt="Save Tax logo">
+        </div>
+    
+        <div id="Title">
+            <h1><a href="index.html">SaveTax</a></h1>
+        </div>
+        <div id="Calculator">
+            <h4><a href="calculator.html">Calculator</a></h4>
+        </div>
+        <div id="Blog">
+            <h4><a href="blog.html">Blog</a></h4>
+        </div>
+        <div id="Company" class="dropdown">
+            <h4><a href="#">Company</a></h4>
+            <div class="dropdown-content">
+                <a href="about.html" target="_blank">About Us</a>
+                <a href="team.html" target="_blank">Support</a>
+                <a href="careers.html" target="_blank">Trust & Safety</a>
+            </div>
+        </div>
+    </div>
+    
+    <div id="Titletext">
+        <h1>Maximize Savings, Minimize Taxes</h1>
+    </div>
+    <div id="Titletext2">
+        <h4>Financial services software platform</h4>
+    </div>
+   
+    <div id="boxes-container">
+        <a href="forms.html" target="_blank" class="box">
+            <img src="b1.png" alt="Box 1 Image" class="box-image">
+            <h3>Max ITC</h3>
+            <p>A new model of ITC management that helps businesses with high purchase complexity to increase efficiency of their working capital.</p>
+        </a>
+        <a href="forms.html" target="_blank" class="box">
+            <img src="b2.png" alt="Box 2 Image" class="box-image">
+            <h3>Enterprise</h3>
+            <p>Our connected finance ecosystem is enabling new paths to efficiency and profitability while ensuring 100% compliance.</p>
+        </a>
+        <a href="forms.html" target="_blank" class="box">
+            <img src="b3.png" alt="Box 3 Image" class="box-image">
+            <h3>ITR</h3>
+            <p>Act promptly on missed tax deadlines – Revise your filing, file belated returns and even respond to received notices with ease.</p>
+        </a>
+    </div>
+
+    <div id="tax-calculator-box">
+        <div class="calculator-content">
+            <!-- Form Section -->
+            <div class="input-section">
+                <div class="input-box">
+                    <h3>Enter Details to calculate your tax</h3>
+                    <label for="income">Enter annual income</label>
+                    <input type="text" id="income" placeholder="Enter your income">
+                    <div id="tax-message"></div>
+                    <button type="button" onclick="calculateTaxCategory()">Calculate</button>
+                    <script src="calculator.js"></script>
+                </div>
+            </div>
+            
+            <!-- Benefits Section -->
+            <div class="benefits-section">
+                <img src="5023652.png" alt="Benefits Image" class="benefits-image">
+                <h3>Benefits of Checking Tax</h3>
+                <ul>
+                    <li>&#10003; Minimize taxes, make accurate decisions, and feel confident.</li>
+                    <li>&#10003; Enhance financial health by managing taxes effectively.</li>
+                    <li>&#10003; Helps in selecting the right tax regime.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Income Tax Section -->
+    <div id="income-tax-container">
+        <div id="income-tax">
+            <h1>What is Income Tax?</h1>
+            <p>
+                Income tax is a tax imposed by a government on the income earned by individuals and businesses within its jurisdiction.
+                Individuals are typically required to file an income tax return annually, reporting their income from various sources, such as wages, self-employment income, investment income, and other types of income. The tax liability is then calculated based on the individual's total income and applicable tax rates, taking into account any deductions, credits, or exemptions that may be available.
+            </p>
+            
+            <h2>Income Tax Act for Tax Saving</h2>
+            <p>There are various sections under which you can save income tax in India. The most popular sections are:</p>
+            
+            <ul>
+                <li><strong>Section 80C:</strong> This section allows you to deduct up to ₹1.5 lakh from your taxable income for investments made in certain financial instruments, such as Public Provident Fund (PPF), Employee Provident Fund (EPF), Unit Linked Insurance Plans (ULIPs), National Pension System (NPS), Equity Linked Saving Schemes (ELSS), and five-year tax-saving bank fixed deposits.</li>
+                <li><strong>Section 80D:</strong> This section allows you to deduct up to ₹25,000 from your taxable income for the premiums paid towards health insurance for yourself, your spouse, and your dependent children. If you are paying for your parents' health insurance, you can claim an additional deduction of ₹25,000, up to a maximum of ₹50,000 per year.</li>
+                <li><strong>Section 80E:</strong> This section allows you to deduct the interest paid on an education loan for yourself, your spouse, or your children. The deduction is not limited to any specific amount.</li>
+                <li><strong>Section 80G:</strong> This section allows you to deduct donations made to certain charitable organizations from your taxable income. The deduction is limited to 50% of the donated amount, up to a maximum of 10% of your total income.</li>
+                <li><strong>Section 80TTA:</strong> This section allows you to deduct the interest earned on your savings account deposit up to ₹10,000 from your taxable income.</li>
+                <li><strong>Section 80EE:</strong> This section allows first-time home buyers to deduct the interest paid on a home loan up to ₹50,000 from their taxable income. The loan must have been taken between April 1, 2019, and March 31, 2022, and the value of the house should not exceed ₹50 lakh.</li>
+                <li><strong>Section 80EEA:</strong> This section allows first-time home buyers to deduct an additional ₹1.5 lakh from their taxable income for the interest paid on a home loan. The loan must have been taken between April 1, 2019, and March 31, 2022, and the value of the house should not exceed ₹45 lakh.</li>
+            </ul>
+        </div>
+        <img src="Income.jpg" alt="Income Tax Image" id="income-tax-image">
+    </div>
+
+    <!-- New Footer Section for FAQs -->
+    <div id="faq-footer">
+        <h3>Frequently Asked Questions</h3>
+        <ul>
+            <li class="faq-item">
+                <div class="faq-question">Who should file an ITR?</div>
+                <div class="faq-answer">An individual whose annual income is more than the basic exemption limit of ₹2.5 lakh should file an ITR. The basic exemption limit for senior citizens (60 years onwards and less than 80 years) is ₹3 lakh, and for super senior citizens is ₹5 lakh.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question">How can I claim deductions for tax saving?</div>
+                <div class="faq-answer">You should file an income tax return to claim tax deductions for tax savings such as ELSS, PPF, NSC investments, and for payments such as housing loan repayments, insurance premiums, and donations.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question">I receive my salary income after deduction of TDS. Am I required to file an income tax return?</div>
+                <div class="faq-answer">You are required to file an income tax return once your annual income exceeds ₹2.5 lakh. A deduction of TDS does not replace the requirement to file ITR. While e-filing your ITR, you should furnish the details of your annual income, claim deductions, and credit for TDS deducted by your employer.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question">How do I check TDS details from my Form 26AS?</div>
+                <div class="faq-answer">You can check your Form 26AS from your e-filing login. ClearTax’s e-filing software auto-populates the TDS details from your Form 26AS in your income tax return.</div>
+            </li>
+            <li class="faq-item">
+                <div class="faq-question">How can I claim an income tax refund?</div>
+                <div class="faq-answer">If the TDS deducted from your income is higher than your tax liability, you can claim an income tax refund. You should file your ITR and verify it online or through a physical copy. The income tax department will process your refund within 60 days.</div>
+            </li>
+        </ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
